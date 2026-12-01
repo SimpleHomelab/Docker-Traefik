@@ -1,7 +1,7 @@
 services:
   # Maintainerr - Manage Plex Media
   maintainerr:
-    image: ghcr.io/jorenn92/maintainerr:latest
+    image: ghcr.io/maintainerr/maintainerr:latest
     container_name: maintainerr
     security_opt:
       - no-new-privileges:true
